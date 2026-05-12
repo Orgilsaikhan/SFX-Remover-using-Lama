@@ -1,0 +1,46 @@
+# Manhwa SFX Remover - Ignore patterns
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Model weights (download separately)
+models/*.pt
+models/*.ckpt
+models/*.pth
+models/*.safetensors
+models/lama/
+models/sam/
+
+# Processing directories
+input/
+output/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Training runs
+runs/
+datasets/
+
+# Logs
+*.log

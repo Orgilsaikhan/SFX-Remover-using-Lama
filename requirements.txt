@@ -1,0 +1,42 @@
+# ============================================================
+# Manhwa SFX Remover - Requirements
+# ============================================================
+# Install PyTorch with CUDA first:
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+# Then install the rest:
+#   pip install -r requirements.txt
+# ============================================================
+
+# Core ML / Vision
+ultralytics>=8.1.0
+opencv-python-headless>=4.9.0
+Pillow>=10.0.0
+numpy>=1.24.0
+scipy>=1.11.0
+scikit-image>=0.21.0
+
+# Inpainting - LaMa dependencies
+kornia>=0.7.0
+omegaconf>=2.3.0
+easydict>=1.10
+
+# OCR for text classification
+easyocr>=1.7.0
+
+# Segment Anything (optional, for mask refinement)
+segment-anything @ git+https://github.com/facebookresearch/segment-anything.git
+
+# Web UI
+gradio>=4.0.0
+
+# Utilities
+tqdm>=4.65.0
+colorama>=0.4.6
+pyyaml>=6.0
+requests>=2.31.0
+aiofiles>=23.0.0
+
+# Optional acceleration
+# xformers  # install separately matching your CUDA version
+# onnxruntime-gpu>=1.16.0
+# tensorrt  # install from NVIDIA
